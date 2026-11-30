@@ -59,7 +59,7 @@
     "dotenv": "^16.4.7",
     "intuit-oauth": "file:vendor/intuit-oauth-4.2.5-nst.1.tgz",
     "node-quickbooks": "file:vendor/node-quickbooks-2.0.50-nst.1.tgz",
-    "open": "^9.1.0",
+    "open": "^11.0.4",
     "zod": "^4.6.7"
   },
   "devDependencies": {
